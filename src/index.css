@@ -1,0 +1,141 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-page: #090D0B;
+  --bg-page-alt: #0C1310;
+  --bg-surface: #101814;
+  --bg-surface-elevated: #15221B;
+  --accent-primary: #86EFAC;
+  --accent-secondary: #5EEAD4;
+  --accent-soft: #BBF7D0;
+  --accent-deep: #16A34A;
+  --text-heading: #F2FDF8;
+  --text-body: #B4C7BD;
+  --text-muted: #7A9286;
+  --border-subtle: rgba(134, 239, 172, 0.10);
+  --border-hover: rgba(134, 239, 172, 0.28);
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: #090D0B;
+  color: #B4C7BD;
+  overflow-x: hidden;
+  max-width: 100vw;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  overflow-x: hidden;
+  max-width: 100vw;
+  background-color: #090D0B;
+  color: #B4C7BD;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  color: #F2FDF8;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #090D0B;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #15221B;
+  border-radius: 4px;
+  border: 1px solid rgba(134, 239, 172, 0.12);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(134, 239, 172, 0.35);
+}
+
+/* Subtle dot-grid pattern */
+.bg-dot-grid {
+  background-image: radial-gradient(rgba(134, 239, 172, 0.07) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+/* Glassmorphism helpers */
+.glass-panel {
+  background: rgba(16, 24, 20, 0.85);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(134, 239, 172, 0.10);
+}
+
+.glass-panel-hover {
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.glass-panel-hover:hover {
+  background: rgba(21, 34, 27, 0.95);
+  border-color: rgba(134, 239, 172, 0.28);
+  box-shadow: 0 10px 30px -10px rgba(134, 239, 172, 0.15);
+  transform: translateY(-4px);
+}
+
+/* Glow effects */
+.glow-primary {
+  box-shadow: 0 0 30px rgba(134, 239, 172, 0.15);
+}
+
+.glow-primary-hover:hover {
+  box-shadow: 0 0 35px rgba(134, 239, 172, 0.25);
+}
+
+/* Monospace chip */
+.tech-chip {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.75rem;
+  letter-spacing: 0.02em;
+}
+
+/* Sound wave animation */
+@keyframes soundwave {
+  0%, 100% {
+    height: 4px;
+  }
+  50% {
+    height: 24px;
+  }
+}
+
+.animate-wave-1 {
+  animation: soundwave 1.2s ease-in-out infinite 0.1s;
+}
+.animate-wave-2 {
+  animation: soundwave 1.2s ease-in-out infinite 0.3s;
+}
+.animate-wave-3 {
+  animation: soundwave 1.2s ease-in-out infinite 0.2s;
+}
+.animate-wave-4 {
+  animation: soundwave 1.2s ease-in-out infinite 0.5s;
+}
+.animate-wave-5 {
+  animation: soundwave 1.2s ease-in-out infinite 0.4s;
+}
+
+/* Respect reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  ::before,
+  ::after {
+    animation-delay: -1ms !important;
+    animation-duration: 1ms !important;
+    animation-iteration-count: 1 !important;
+    background-attachment: initial !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0s !important;
+    transition-delay: 0s !important;
+  }
+}
