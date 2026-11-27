@@ -13,7 +13,7 @@ export const personalInfo = {
   location: "Anandpur, Kolkata, India",
   email: "arghya12oct@gmail.com",
   phone: "+91 8016792488",
-  resumePath: "/Arghya_Mukherjee_Resume.pdf",
+  resumePath: "./Arghya_Mukherjee_Resume.pdf",
   // Social links - Updated with Arghya's verified direct profile URLs
   social: {
     linkedin: "https://www.linkedin.com/in/arghya-mukherjee-79595b388",

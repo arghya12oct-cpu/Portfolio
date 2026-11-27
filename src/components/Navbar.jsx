@@ -1,6 +1,6 @@
 import { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { Menu, X, FileDown, ArrowUpRight } from 'lucide-react';
+import { Menu, X, FileText, ArrowUpRight } from 'lucide-react';
 import { personalInfo, navLinks } from '../data';
 
 export default function Navbar() {
@@ -92,13 +92,13 @@ export default function Navbar() {
         <div className="flex items-center gap-3">
           <a
             href={personalInfo.resumePath}
-            download="Arghya_Mukherjee_Resume.pdf"
             target="_blank"
             rel="noopener noreferrer"
             className="hidden sm:inline-flex items-center gap-2 px-3.5 py-1.5 rounded-lg text-xs font-mono font-medium text-accent-primary border border-accent-primary/40 bg-surface/60 hover:bg-surface-elevated hover:border-accent-primary hover:shadow-[0_0_15px_rgba(134,239,172,0.2)] transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-accent-primary"
-            aria-label="Download Arghya Mukherjee's Resume (PDF)"
+            aria-label="View Arghya Mukherjee's Resume (PDF)"
+            title="View Resume in browser"
           >
-            <FileDown className="w-3.5 h-3.5" />
+            <FileText className="w-3.5 h-3.5" />
             <span>Resume</span>
           </a>
 
@@ -149,12 +149,13 @@ export default function Navbar() {
               <div className="pt-3 mt-2 border-t border-subtle">
                 <a
                   href={personalInfo.resumePath}
-                  download="Arghya_Mukherjee_Resume.pdf"
+                  target="_blank"
+                  rel="noopener noreferrer"
                   onClick={() => setMobileMenuOpen(false)}
                   className="flex items-center justify-center gap-2 w-full py-2.5 rounded-lg text-sm font-mono font-medium text-page bg-gradient-to-r from-accent-soft via-accent-primary to-accent-deep shadow-[0_0_20px_rgba(134,239,172,0.3)]"
                 >
-                  <FileDown className="w-4 h-4" />
-                  <span>Download Resume PDF</span>
+                  <FileText className="w-4 h-4" />
+                  <span>View Resume (PDF)</span>
                 </a>
               </div>
             </div>

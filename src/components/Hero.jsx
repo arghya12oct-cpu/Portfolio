@@ -1,6 +1,6 @@
 import { useState, useEffect } from 'react';
 import { motion } from 'framer-motion';
-import { ArrowDown, FileDown, Sparkles, ExternalLink, Mail, Trophy, Brain, Terminal } from 'lucide-react';
+import { ArrowDown, FileText, Sparkles, ExternalLink, Mail, Trophy, Brain, Terminal } from 'lucide-react';
 import { FaGithub, FaLinkedinIn } from 'react-icons/fa';
 import { personalInfo } from '../data';
 
@@ -97,13 +97,13 @@ export default function Hero() {
 
               <a
                 href={personalInfo.resumePath}
-                download="Arghya_Mukherjee_Resume.pdf"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center justify-center gap-2.5 px-6 py-3.5 rounded-xl font-mono text-xs font-semibold text-accent-primary bg-surface/90 border border-accent-primary/40 hover:border-accent-primary hover:bg-surface-elevated hover:shadow-glow-sm hover:scale-[1.02] active:scale-[0.98] transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-accent-primary focus:ring-offset-2 focus:ring-offset-page"
-                aria-label="Download Arghya Mukherjee's Resume (PDF)"
+                aria-label="View Arghya Mukherjee's Resume (PDF)"
+                title="View Resume in browser"
               >
-                <FileDown className="w-4 h-4" />
+                <FileText className="w-4 h-4" />
                 <span>Resume</span>
               </a>
             </div>
