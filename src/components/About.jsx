@@ -146,14 +146,14 @@ export default function About() {
                 </div>
               </div>
 
-              {/* AWS Community Highlight */}
+              {/* Professional Goal Highlight */}
               <div className="mt-6 pt-5 border-t border-subtle">
                 <div className="p-3.5 rounded-xl bg-surface-elevated/70 border border-accent-primary/20 flex items-center justify-between">
                   <div className="flex flex-col">
                     <span className="text-xs font-heading font-semibold text-accent-soft">
-                      AWS
+                      Your Organization
                     </span>
-                    <span className="text-[11px] text-text-muted">Community & Cloud Tech</span>
+                    <span className="text-[11px] text-text-muted">Target Organization</span>
                   </div>
                   <span className="px-2.5 py-1 rounded-md bg-accent-primary/10 text-accent-primary font-mono text-xs font-medium">
                     Eager to Learn & Build

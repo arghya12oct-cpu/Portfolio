@@ -50,7 +50,7 @@ export default function Contact() {
           </h2>
           <div className="mt-4 w-full h-[3px] rounded-full bg-gradient-to-r from-accent-primary via-accent-primary/30 to-transparent shadow-[0_0_10px_rgba(134,239,172,0.25)]" />
           <p className="text-sm sm:text-base text-text-muted mt-3 max-w-xl">
-            Whether discussing AWS initiatives, hackathon teams, AI/ML research, or student collaborations, feel free to reach out.
+            Whether discussing opportunities at your organization, hackathon teams, AI/ML research, or technical collaborations, feel free to reach out.
           </p>
         </div>
 
@@ -258,7 +258,7 @@ export default function Contact() {
                   <input
                     id="contact-subject"
                     type="text"
-                    placeholder="AWS Collaboration / Opportunity"
+                    placeholder="Your Organization Opportunity / Collaboration"
                     value={formData.subject}
                     onChange={(e) => setFormData({ ...formData, subject: e.target.value })}
                     className="w-full px-4 py-2.5 rounded-xl bg-surface border border-subtle text-sm text-text-heading placeholder-text-muted/50 focus:outline-none focus:border-accent-primary focus:ring-1 focus:ring-accent-primary transition-all"

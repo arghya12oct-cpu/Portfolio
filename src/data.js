@@ -29,8 +29,8 @@ export const personalInfo = {
     "Interested in Data Analytics",
     "Robotics Enthusiast",
   ],
-  bio: "Dedicated and hardworking Computer Science Engineering student at Heritage Institute of Technology, Kolkata (HITK), passionate about AI/ML, Computer Vision, and building hands-on technological solutions. Eager to grow through peer collaboration, continuous learning, and impactful contributions as an active member of AWS.",
-  objective: "Intent to serve AWS as a dedicated & hardworking member, want to do my work with the best of my abilities & with expectation of being in symbiosis. Eager to learn new things, develop new skills & intend to improve myself in every step of activities through AWS.",
+  bio: "Dedicated and hardworking Computer Science Engineering student at Heritage Institute of Technology, Kolkata (HITK), passionate about AI/ML, Computer Vision, and building hands-on technological solutions. Eager to grow through peer collaboration, continuous learning, and impactful contributions as an active member of your organization.",
+  objective: "Intent to serve your organization as a dedicated & hardworking member, want to do my work with the best of my abilities & with expectation of being in symbiosis. Eager to learn new things, develop new skills & intend to improve myself in every step of activities through your organization.",
   quickFacts: [
     { label: "Location", value: "Anandpur, Kolkata, India" },
     { label: "Education", value: "B.Tech CSE at HITK (Pursuing)" },
@@ -43,7 +43,7 @@ export const stats = [
   { value: 8, label: "Hackathons", suffix: "+", desc: "Events & Competitions participated across JU, HITK & Microsoft" },
   { value: 2, label: "Finalist Titles", suffix: "", desc: "Hack-Among-Us (HITK) & HackTonix'26 Finalist" },
   { value: 9.2, label: "Semester 1 SGPA", decimals: 1, suffix: "", desc: "Year 1 YGPA: 8.6 at HITK CSE" },
-  { value: 3, label: "Tech Communities", suffix: "", desc: "AWS, IEEE JU, JGEC Community" },
+  { value: 3, label: "Tech Communities", suffix: "", desc: "Student Chapters, IEEE JU, JGEC Community" },
 ];
 
 export const educationList = [
@@ -82,7 +82,7 @@ export const educationList = [
       "Passed Semester 1 with SGPA of 9.2 and cumulative YGPA of 8.6.",
       "Learned academic knowledge in core subjects: Data Structures & Algorithms, C Programming, and Problem Solving.",
       "Active participant representing HITK in collegiate hackathons (Hack-Among-Us Finalist, HackTonix'26 Finalist).",
-      "Engaged member in student tech chapters: AWS, IEEE JU, and JGEC Student Community."
+      "Engaged member in student tech chapters, IEEE JU, and JGEC Student Community."
     ]
   },
   {
@@ -353,9 +353,9 @@ export const coCurricular = [
 
 export const memberships = [
   {
-    organization: "AWS",
-    role: "Active Member",
-    desc: "Enthusiastic participant contributing to developer initiatives, peer workshops, and campus community tech projects."
+    organization: "Your Organization",
+    role: "Prospective Member",
+    desc: "Enthusiastic participant contributing to technical initiatives, peer workshops, and high-impact engineering projects."
   },
   {
     organization: "IEEE - Jadavpur University Student Branch",

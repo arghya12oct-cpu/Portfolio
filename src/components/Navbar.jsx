@@ -55,7 +55,7 @@ export default function Navbar() {
               Arghya Mukherjee
             </span>
             <span className="text-[10px] sm:text-[11px] font-mono text-accent-secondary/80 -mt-0.5 truncate">
-              HITK CSE • AWS
+              HITK CSE
             </span>
           </div>
         </a>
