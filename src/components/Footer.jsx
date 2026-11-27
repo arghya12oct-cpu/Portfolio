@@ -61,7 +61,7 @@ export default function Footer() {
             <span className="text-accent-soft font-semibold">Arghya Mukherjee</span>
           </p>
           <p className="text-[11px] text-text-muted/70 mt-0.5">
-            Prepared for GDG On Campus HITK
+            Prepared for AWS
           </p>
         </div>
       </div>

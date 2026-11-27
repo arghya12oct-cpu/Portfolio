@@ -4,10 +4,10 @@ import { certifications } from '../data';
 
 export default function Certifications() {
   return (
-    <section id="certifications" className="py-20 px-4 sm:px-6 lg:px-8 bg-page relative">
+    <section id="certifications" className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 bg-page relative">
       <div className="max-w-[1200px] mx-auto">
         {/* Section Sub-Header */}
-        <div className="mb-12">
+        <div className="mb-8 sm:mb-10">
           <span className="text-xs font-mono text-accent-primary uppercase tracking-widest block mb-2">
             Certifications & Continuous Learning
           </span>

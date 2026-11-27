@@ -4,10 +4,10 @@ import { personalInfo } from '../data';
 
 export default function About() {
   return (
-    <section id="about" className="py-24 px-4 sm:px-6 lg:px-8 bg-page-alt relative">
+    <section id="about" className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 bg-page-alt relative">
       <div className="max-w-[1200px] mx-auto">
         {/* Section Header */}
-        <div className="mb-12">
+        <div className="mb-8 sm:mb-10">
           <span className="text-xs font-mono text-accent-primary uppercase tracking-widest block mb-2">
             01 / About Me
           </span>
@@ -146,14 +146,14 @@ export default function About() {
                 </div>
               </div>
 
-              {/* GDG Candidacy Highlight */}
+              {/* AWS Community Highlight */}
               <div className="mt-6 pt-5 border-t border-subtle">
                 <div className="p-3.5 rounded-xl bg-surface-elevated/70 border border-accent-primary/20 flex items-center justify-between">
                   <div className="flex flex-col">
                     <span className="text-xs font-heading font-semibold text-accent-soft">
-                      GDG On Campus HITK
+                      AWS
                     </span>
-                    <span className="text-[11px] text-text-muted">Interview Candidate</span>
+                    <span className="text-[11px] text-text-muted">Community & Cloud Tech</span>
                   </div>
                   <span className="px-2.5 py-1 rounded-md bg-accent-primary/10 text-accent-primary font-mono text-xs font-medium">
                     Eager to Learn & Build

@@ -7,10 +7,10 @@ export default function Education() {
   const pastEducation = educationList.filter(e => !e.isCurrent);
 
   return (
-    <section id="education" className="py-24 px-4 sm:px-6 lg:px-8 bg-page relative">
+    <section id="education" className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 bg-page relative">
       <div className="max-w-[1200px] mx-auto">
         {/* Section Header */}
-        <div className="mb-14">
+        <div className="mb-8 sm:mb-10">
           <span className="text-xs font-mono text-accent-primary uppercase tracking-widest block mb-2 font-semibold">
             02 / Academic Excellence
           </span>

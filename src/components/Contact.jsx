@@ -38,10 +38,10 @@ export default function Contact() {
   };
 
   return (
-    <section id="contact" className="py-24 px-4 sm:px-6 lg:px-8 bg-page-alt relative">
+    <section id="contact" className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 bg-page-alt relative">
       <div className="max-w-[1200px] mx-auto">
         {/* Section Header */}
-        <div className="mb-14">
+        <div className="mb-8 sm:mb-10">
           <span className="text-xs font-mono text-accent-primary uppercase tracking-widest block mb-2">
             08 / Get In Touch
           </span>
@@ -50,7 +50,7 @@ export default function Contact() {
           </h2>
           <div className="mt-4 w-full h-[3px] rounded-full bg-gradient-to-r from-accent-primary via-accent-primary/30 to-transparent shadow-[0_0_10px_rgba(134,239,172,0.25)]" />
           <p className="text-sm sm:text-base text-text-muted mt-3 max-w-xl">
-            Whether discussing GDG initiatives, hackathon teams, AI/ML research, or student collaborations, feel free to reach out.
+            Whether discussing AWS initiatives, hackathon teams, AI/ML research, or student collaborations, feel free to reach out.
           </p>
         </div>
 
@@ -258,7 +258,7 @@ export default function Contact() {
                   <input
                     id="contact-subject"
                     type="text"
-                    placeholder="GDG On Campus HITK Collaboration / Opportunity"
+                    placeholder="AWS Collaboration / Opportunity"
                     value={formData.subject}
                     onChange={(e) => setFormData({ ...formData, subject: e.target.value })}
                     className="w-full px-4 py-2.5 rounded-xl bg-surface border border-subtle text-sm text-text-heading placeholder-text-muted/50 focus:outline-none focus:border-accent-primary focus:ring-1 focus:ring-accent-primary transition-all"

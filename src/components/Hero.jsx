@@ -40,7 +40,7 @@ export default function Hero() {
   return (
     <section
       id="hero"
-      className="relative min-h-screen flex items-center justify-center pt-24 pb-16 px-4 sm:px-6 lg:px-8 overflow-hidden bg-page"
+      className="relative min-h-[auto] lg:min-h-screen flex items-center justify-center pt-16 sm:pt-20 lg:pt-24 pb-8 sm:pb-12 lg:pb-16 px-4 sm:px-6 lg:px-8 overflow-hidden bg-page"
     >
       {/* Background Dot Grid */}
       <div className="absolute inset-0 bg-dot-grid opacity-75 pointer-events-none" />
@@ -54,7 +54,7 @@ export default function Hero() {
         }}
       />
 
-      <div className="relative max-w-[1200px] w-full mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
+      <div className="relative max-w-[1200px] w-full mx-auto grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-8 items-center">
         {/* Left Column: Intro & Headline */}
         <motion.div
           initial={{ opacity: 0, y: 24 }}
@@ -62,17 +62,6 @@ export default function Hero() {
           transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1] }}
           className="lg:col-span-7 flex flex-col items-start text-left"
         >
-          {/* Pill Badge */}
-          <div className="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-surface border border-subtle shadow-glow-sm mb-6">
-            <span className="relative flex h-2 w-2">
-              <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-accent-primary opacity-75" />
-              <span className="relative inline-flex rounded-full h-2 w-2 bg-accent-primary" />
-            </span>
-            <span className="text-xs font-mono font-medium text-accent-soft tracking-wider">
-              {personalInfo.badge}
-            </span>
-          </div>
-
           {/* Main Heading */}
           <h1 className="text-3xl sm:text-5xl lg:text-6xl font-extrabold font-heading text-text-heading tracking-tight leading-[1.15] mb-4 break-words">
             Hi, I'm{' '}
@@ -162,13 +151,6 @@ export default function Hero() {
                   className="inline-flex items-center justify-center px-3.5 py-1.5 rounded-xl font-heading font-semibold text-xs text-page bg-gradient-to-r from-accent-soft via-accent-primary to-accent-deep shadow-[0_0_15px_rgba(134,239,172,0.25)] hover:shadow-[0_0_25px_rgba(134,239,172,0.5)] hover:scale-[1.05] active:scale-[0.96] transition-all duration-200"
                 >
                   Achievements
-                </a>
-
-                <a
-                  href="#why-gdg"
-                  className="inline-flex items-center justify-center px-3.5 py-1.5 rounded-xl font-heading font-semibold text-xs text-page bg-gradient-to-r from-accent-soft via-accent-primary to-accent-deep shadow-[0_0_15px_rgba(134,239,172,0.25)] hover:shadow-[0_0_25px_rgba(134,239,172,0.5)] hover:scale-[1.05] active:scale-[0.96] transition-all duration-200"
-                >
-                  Why GDG HITK?
                 </a>
 
                 <a
@@ -277,8 +259,8 @@ export default function Hero() {
                 <Terminal className="w-4 h-4" />
               </div>
               <div className="flex flex-col text-left">
-                <span className="text-xs font-semibold text-text-heading font-heading leading-tight">DSA in C++</span>
-                <span className="text-[10px] font-mono text-accent-secondary leading-tight mt-0.5">Data Structures & Algorithms</span>
+                <span className="text-xs font-semibold text-text-heading font-heading leading-tight">DSA</span>
+                <span className="text-[10px] font-mono text-accent-secondary leading-tight mt-0.5">C++</span>
               </div>
             </motion.div>
 
@@ -310,7 +292,7 @@ export default function Hero() {
       {/* Scroll Down Indicator */}
       <a
         href="#about"
-        className="absolute bottom-6 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 text-text-muted hover:text-accent-primary transition-colors focus:outline-none"
+        className="hidden lg:flex absolute bottom-6 left-1/2 -translate-x-1/2 flex-col items-center gap-2 text-text-muted hover:text-accent-primary transition-colors focus:outline-none"
         aria-label="Scroll down to about section"
       >
         <span className="text-[11px] font-mono uppercase tracking-widest text-text-muted">Scroll Down</span>

@@ -9,7 +9,6 @@
 export const personalInfo = {
   name: "Arghya Mukherjee",
   role: "B.Tech CSE Student | AI/ML Enthusiast | 2 Hackathon Finalist",
-  badge: "GDG HITK Member",
   college: "Heritage Institute of Technology, Kolkata (HITK)",
   location: "Anandpur, Kolkata, India",
   email: "arghya12oct@gmail.com",
@@ -30,8 +29,8 @@ export const personalInfo = {
     "Interested in Data Analytics",
     "Robotics Enthusiast",
   ],
-  bio: "Dedicated and hardworking Computer Science Engineering student at Heritage Institute of Technology, Kolkata (HITK), passionate about AI/ML, Computer Vision, and building hands-on technological solutions. Eager to grow through peer collaboration, continuous learning, and impactful contributions as an active member of GDG On Campus HITK.",
-  objective: "Intent to serve GDG HITK Organization as a dedicated & hardworking member, want to do my work with the best of my abilities & with expectation of being in symbiosis. Eager to learn new things, develop new skills & intend to improve myself in every step of activities through GDG HITK.",
+  bio: "Dedicated and hardworking Computer Science Engineering student at Heritage Institute of Technology, Kolkata (HITK), passionate about AI/ML, Computer Vision, and building hands-on technological solutions. Eager to grow through peer collaboration, continuous learning, and impactful contributions as an active member of AWS.",
+  objective: "Intent to serve AWS as a dedicated & hardworking member, want to do my work with the best of my abilities & with expectation of being in symbiosis. Eager to learn new things, develop new skills & intend to improve myself in every step of activities through AWS.",
   quickFacts: [
     { label: "Location", value: "Anandpur, Kolkata, India" },
     { label: "Education", value: "B.Tech CSE at HITK (Pursuing)" },
@@ -44,7 +43,7 @@ export const stats = [
   { value: 8, label: "Hackathons", suffix: "+", desc: "Events & Competitions participated across JU, HITK & Microsoft" },
   { value: 2, label: "Finalist Titles", suffix: "", desc: "Hack-Among-Us (HITK) & HackTonix'26 Finalist" },
   { value: 9.2, label: "Semester 1 SGPA", decimals: 1, suffix: "", desc: "Year 1 YGPA: 8.6 at HITK CSE" },
-  { value: 3, label: "Tech Communities", suffix: "", desc: "GDG On Campus HITK, IEEE JU, JGEC Community" },
+  { value: 3, label: "Tech Communities", suffix: "", desc: "AWS, IEEE JU, JGEC Community" },
 ];
 
 export const educationList = [
@@ -83,7 +82,7 @@ export const educationList = [
       "Passed Semester 1 with SGPA of 9.2 and cumulative YGPA of 8.6.",
       "Learned academic knowledge in core subjects: Data Structures & Algorithms, C Programming, and Problem Solving.",
       "Active participant representing HITK in collegiate hackathons (Hack-Among-Us Finalist, HackTonix'26 Finalist).",
-      "Engaged member in student tech chapters: GDG On Campus HITK, IEEE JU, and JGEC Student Community."
+      "Engaged member in student tech chapters: AWS, IEEE JU, and JGEC Student Community."
     ]
   },
   {
@@ -354,7 +353,7 @@ export const coCurricular = [
 
 export const memberships = [
   {
-    organization: "GDG On Campus HITK",
+    organization: "AWS",
     role: "Active Member",
     desc: "Enthusiastic participant contributing to developer initiatives, peer workshops, and campus community tech projects."
   },
@@ -370,28 +369,6 @@ export const memberships = [
   }
 ];
 
-export const whyGDG = {
-  headline: "Why GDG On Campus HITK?",
-  quote: "Intent to serve GDG HITK Organization as a dedicated & hardworking member, want to do my work with the best of my abilities & with expectation of being in symbiosis. Eager to learn new things, develop new skills & intend to improve myself in every step of activities through GDG HITK.",
-  pillars: [
-    {
-      title: "Learn & Upskill",
-      icon: "BookOpen",
-      desc: "Deepen expertise in Google technologies, the Gemini API ecosystem, Cloud fundamentals, and scalable modern software development alongside like-minded peers and supportive mentors."
-    },
-    {
-      title: "Build & Innovate",
-      icon: "Code2",
-      desc: "Collaborate in team hackathons, Google Solution Challenges, and open-source campus products—translating research in AI/ML and computer vision into tangible, user-friendly solutions."
-    },
-    {
-      title: "Contribute & Empower",
-      icon: "Users",
-      desc: "Give back to HITK by actively organizing technical sessions, helping fellow students get started with coding, and putting in hard work to make every GDG initiative a resounding success."
-    }
-  ]
-};
-
 export const navLinks = [
   { label: "Home", href: "#hero" },
   { label: "About", href: "#about" },
@@ -400,6 +377,5 @@ export const navLinks = [
   { label: "Startup", href: "#startup" },
   { label: "Skills", href: "#skills" },
   { label: "Achievements", href: "#achievements" },
-  { label: "Why GDG?", href: "#why-gdg" },
   { label: "Contact", href: "#contact" },
 ];

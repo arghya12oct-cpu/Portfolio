@@ -10,7 +10,6 @@ import Startup from './components/Startup';
 import Skills from './components/Skills';
 import Certifications from './components/Certifications';
 import Achievements from './components/Achievements';
-import WhyGDG from './components/WhyGDG';
 import Contact from './components/Contact';
 import Footer from './components/Footer';
 import ProjectModal from './components/ProjectModal';
@@ -47,7 +46,6 @@ export default function App() {
         <Skills />
         <Certifications />
         <Achievements />
-        <WhyGDG />
         <Contact />
       </main>
 
